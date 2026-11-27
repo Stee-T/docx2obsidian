@@ -1,0 +1,25 @@
+# working state / reports (never shipped)
+.work/
+
+# local corpus artifacts (privacy + size) — never commit inputs or rendered output
+md/
+docx/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+build/
+dist/
+
+# coverage artifacts (pytest-cov + subprocess data files)
+.coverage
+.coverage.*
+coverage.xml
+
+# backups / scratch
+*.bak
+*.bak*
+~$*

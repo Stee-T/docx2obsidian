@@ -1,0 +1,19 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "idempotence: double-run byte-identity checks (full pipeline)",
+    "property: output-invariant checks (parity, tables, KaTeX, chunking, md->md)",
+    "golden: byte-exact golden-file comparison per fixture",
+    "unit: pure-function unit batteries (F-S2 / Z1 / T2 / WL-F1)",
+    "config: convention-config knob behaviour (config.py wiring)",
+    "orchestrator: convert_all.py CLI-contract + guard checks (subprocess, no corpus)",
+    "passcov: pass-level coverage contract (every postprocess/preprocess pass exercised)",
+    "forward_compat: next-version probes (KaTeX 0.19.1 new-throw delta vs the 0.16.25 parity gate)",
+    "fuzz: randomized property tests (hypothesis, B2) — dependency-update safety net over postprocess",
+]
+
+# NOTE: this project is intentionally NOT an installable package — it is a
+# folder of stdlib-only scripts (see CONTRIBUTING "Style"). pyproject.toml
+# exists for pytest configuration only. If a console-script entry point is
+# ever wanted, the scripts must first move into a package; that is deliberately
+# out of scope for v1.0.0.

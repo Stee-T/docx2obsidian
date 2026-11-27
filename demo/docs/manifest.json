@@ -1,0 +1,309 @@
+{
+  "01_colour_semantics": {
+    "colors": {
+      "bold": [
+        "key result",
+        "style-driven emphasis"
+      ],
+      "highlight": [
+        "review this claim",
+        "middle highlight"
+      ],
+      "italic": [
+        "aside note",
+        "paragraph-style aside"
+      ],
+      "strike": [
+        "deprecated API"
+      ]
+    }
+  },
+  "02_math_notes": {
+    "math_objects": 10,
+    "math_semantics": [
+      "\\mathbb{P}",
+      "\\mathbb{R}",
+      "\\hat{v}",
+      "\\overline{AB}",
+      "\\begin{matrix}",
+      "\\frac",
+      "\\sqrt"
+    ],
+    "ordinals": [
+      "1st",
+      "2te"
+    ]
+  },
+  "03_code_pseudo": {
+    "code_lines": [
+      "def solve(n):",
+      "total += k"
+    ],
+    "fences": 1,
+    "pseudo_callouts": 1,
+    "unfenced_prose": [
+      "Note: the constant c denotes the speed of light in vacuum."
+    ]
+  },
+  "04_structure": {
+    "comments": [
+      "Check the derivation here."
+    ],
+    "hardbreaks": [
+      [
+        "line one",
+        "line two"
+      ]
+    ],
+    "lettered": [
+      "First lettered item",
+      "Second lettered item"
+    ],
+    "tables": 2,
+    "toc_entries": [
+      "TOCentryAlpha",
+      "TOCentryBeta"
+    ],
+    "tracked": {
+      "deleted": [
+        "Deleted material."
+      ],
+      "inserted": [
+        "Accepted insertion."
+      ]
+    },
+    "wikilinks": [
+      "the Notes section"
+    ]
+  },
+  "05_mixed_note": {
+    "colors": {
+      "bold": [
+        "orange follow-up"
+      ],
+      "highlight": [
+        "cyan emphasis"
+      ],
+      "strike": [
+        "red deprecation"
+      ]
+    },
+    "comments": [
+      "Add the R-squared here."
+    ],
+    "fences": 1,
+    "hardbreaks": [
+      [
+        "hard",
+        "break pair"
+      ]
+    ],
+    "math_objects": 2,
+    "ordinals": [
+      "1st"
+    ],
+    "tables": 1,
+    "wikilinks": [
+      "Diagnostics"
+    ]
+  },
+  "06_tables_reference": {
+    "tables": 9
+  },
+  "07_math_repair": {
+    "colors": {
+      "bold": [
+        "urgent recheck"
+      ],
+      "highlight": [
+        "review this figure"
+      ],
+      "strike": [
+        "deprecated constant"
+      ]
+    },
+    "fences": 1,
+    "hardbreaks": [
+      [
+        "flag **urgent recheck**,",
+        "==review this figure==, retire ~~deprecated constant~~ now."
+      ]
+    ],
+    "math_objects": 14,
+    "math_semantics": [
+      "\\mathbb{Q}",
+      "\\mathbb{R}",
+      "\\mathbb{P}",
+      "\\hat{v}",
+      "\\overline{AB}",
+      "\\frac",
+      "\\sqrt",
+      "\\sum",
+      "\\mu"
+    ],
+    "ordinals": [
+      "1st",
+      "2nd"
+    ],
+    "subscripts": [
+      [
+        "H",
+        "2"
+      ]
+    ],
+    "superscripts": [
+      [
+        "m",
+        "2"
+      ],
+      [
+        "x",
+        "T"
+      ]
+    ],
+    "tables": 1
+  },
+  "08_links_map": {
+    "dangling_links": [
+      "the missing section"
+    ],
+    "wikilinks": [
+      "the deployment notes",
+      "the alpha Notes",
+      "Release Checklist"
+    ]
+  },
+  "09_clean_office": {
+    "tables": 1
+  },
+  "10_colour_notes": {
+    "colors": {
+      "bold": [
+        "key revenue number",
+        "key latency figure",
+        "style-driven alert",
+        "orange emphasis"
+      ],
+      "highlight": [
+        "review first claim",
+        "review second claim",
+        "middle highlight"
+      ],
+      "italic": [
+        "aside on method",
+        "paragraph-style aside"
+      ],
+      "strike": [
+        "deprecated endpoint",
+        "deprecated flag"
+      ]
+    }
+  },
+  "11_code_blocks": {
+    "code_lines": [
+      "def load(path):",
+      "return f.read()",
+      "def save(path, data):",
+      "print(i)"
+    ],
+    "fences": 3,
+    "pseudo_callouts": 1,
+    "unfenced_prose": [
+      "Note: the constant k counts the retry attempts."
+    ]
+  },
+  "12_mixed_project": {
+    "colors": {
+      "bold": [
+        "orange priority"
+      ],
+      "highlight": [
+        "cyan review"
+      ],
+      "italic": [
+        "olive margin"
+      ],
+      "strike": [
+        "red sunset"
+      ]
+    },
+    "comments": [
+      "Add the p99 number here."
+    ],
+    "fences": 1,
+    "hardbreaks": [
+      [
+        "first",
+        "second line"
+      ],
+      [
+        "alpha",
+        "beta"
+      ]
+    ],
+    "math_objects": 7,
+    "math_semantics": [
+      "\\mathbb{Q}",
+      "\\frac",
+      "\\sum"
+    ],
+    "ordinals": [
+      "3rd"
+    ],
+    "superscripts": [
+      [
+        "cm",
+        "3"
+      ]
+    ],
+    "tables": 2,
+    "wikilinks": [
+      "Benchmarks"
+    ]
+  },
+  "13_notes_batch": {
+    "colors": {
+      "bold": [
+        "orange to stress"
+      ],
+      "highlight": [
+        "cyan to review"
+      ]
+    },
+    "comments": [
+      "Expand the alpha part.",
+      "Trim the beta part."
+    ],
+    "dangling_links": [
+      "the void"
+    ],
+    "fences": 1,
+    "hardbreaks": [
+      [
+        "hard",
+        "break here"
+      ]
+    ],
+    "math_objects": 3,
+    "ordinals": [
+      "4th"
+    ],
+    "pseudo_callouts": 1,
+    "tables": 1,
+    "toc_entries": [
+      "TOCentryGamma",
+      "TOCentryDelta"
+    ],
+    "tracked": {
+      "deleted": [
+        "Gone deletion."
+      ],
+      "inserted": [
+        "Kept insertion."
+      ]
+    },
+    "wikilinks": [
+      "Alpha Section"
+    ]
+  }
+}

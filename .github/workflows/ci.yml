@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+    env:
+      PANDOC_VERSION: "3.14"   # pinned — see README "Version pinning"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # apt's pandoc is years behind and produces different docx output —
+      # install the pinned upstream release .deb instead (documented in README).
+      - name: Install pinned pandoc
+        run: |
+          curl -sSfL -o /tmp/pandoc.deb \
+            "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-1-amd64.deb"
+          echo "dedb81f20345b76d7168ba551d90abceb707977fece789a79874094fe3833915  /tmp/pandoc.deb" | sha256sum -c -
+          sudo dpkg -i /tmp/pandoc.deb
+          pandoc --version | head -1
+
+      - name: Install test dependencies
+        run: pip install pytest pytest-cov dukpy hypothesis ruff
+
+      - name: Lint (new code; converter cores carry documented carve-outs)
+        run: python3 -m ruff check .
+
+      - name: Syntax gates
+        run: |
+          python3 -m py_compile preprocess_docx.py postprocess.py config.py inspect_docx.py convert_all.py testfixtures/gen/run_fixtures.py testfixtures/gen/gen_fixtures.py
+
+      # Subprocess-aware coverage (U4): tests/conftest.py arms the pipeline
+      # stage children via COVERAGE_PROCESS_START, so this measures the whole
+      # pipeline, not just what the parent process imports. The floor is ~5
+      # points below the achieved total (77% locally); pass-level coverage
+      # (tests/test_pass_coverage.py) is the real contract — see CONTRIBUTING
+      # "Coverage philosophy".
+      - name: Unit + golden + property + pass-coverage tests (with coverage)
+        run: >
+          python3 -m pytest tests -q
+          --cov=preprocess_docx --cov=postprocess --cov=config
+          --cov=convert_all --cov=inspect_docx
+          --cov-report=term --cov-report=xml:coverage.xml
+          --cov-fail-under=70
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-${{ matrix.python-version }}
+          path: coverage.xml
+          if-no-files-found: ignore
+
+      - name: Fixture double-run idempotence
+        run: python3 -m pytest tests -q -m idempotence
+
+      # LibreOffice is preinstalled on GitHub-hosted ubuntu runners; the EMF/WMF
+      # fixture exercises the soffice path, and the dup_media fixture exercises
+      # the fail-loud guard (designed non-zero stderr line).
+      - name: Fixture suite end-to-end
+        run: python3 testfixtures/gen/run_fixtures.py

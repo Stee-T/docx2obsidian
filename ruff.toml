@@ -1,0 +1,27 @@
+# Ruff configuration — advisory lint for the repo.
+#
+# The two converter cores (preprocess_docx.py, postprocess.py) are dense,
+# battle-tested code where the minimal-diff principle rules: they are EXCLUDED
+# from most rules on purpose (a lint-driven edit to a load-bearing regex is a
+# regression risk no lint can see). New code (tests, scripts, orchestrator,
+# config) is held to the full selected set.
+
+line-length = 100
+
+[lint]
+select = ["E4", "E7", "E9", "F", "B", "C4", "SIM"]
+ignore = ["E731", "SIM105", "SIM108"]
+
+[lint.per-file-ignores]
+# B023/B905/F401 additions (lint-cleanup 2026-11-26): every remaining core-file
+# finding is safe-by-design and verified site-by-site — B023 closures are all
+# consumed within the same loop iteration (re.sub/re.search run immediately,
+# never stored), B905 zips are pairwise slice idioms whose length delta is the
+# point (cols / cols[1:] for column spans, toks[0::2] / toks[1::2] for
+# delimiter pairs — strict=True would be WRONG here). The one F401 (orphaned
+# `import sys` from the argparse rewrite) was FIXED by deletion, not carved
+# out: correctness rules (F/E9) stay enforced on the cores — that is the line
+# this carve-out policy does not cross.
+"preprocess_docx.py" = ["E501", "E701", "E702", "E741", "B006", "B007", "B020", "B023", "C4", "SIM"]
+"postprocess.py" = ["E501", "E701", "E702", "E741", "B006", "B007", "B023", "B905", "C4", "SIM"]
+"tests/gen_goldens.py" = ["E501"]

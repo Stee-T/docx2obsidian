@@ -1,0 +1,50 @@
+name: Conversion defect
+description: A docx construct converts wrong (math, table, list, link, colour, …)
+title: "[defect] "
+labels: ["defect"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Paste the wrong markdown output and describe what you expected.
+      placeholder: Wrong output … / expected …
+    validations:
+      required: true
+  - type: textarea
+    id: source-facts
+    attributes:
+      label: Source docx facts
+      description: |
+        Word style/construct involved (e.g. "cyan direct-coloured run inside a table cell"), plus the colour/font census from `python3 inspect_docx.py your.docx`.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: |
+        The pipeline is pinned/verified against the pandoc version in the README — include the first line of `pandoc --version`.
+      value: |
+        - pandoc:
+        - Python:
+        - OS:
+        - config used (if not defaults):
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: |
+        Ideally a minimal .docx or the smallest paragraph that triggers it; attach it or describe how to build it with testfixtures/gen/gen_fixtures.py patterns.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I ran the pipeline via `convert_all.py` (not pandoc directly)
+          required: true
+        - label: I included the stderr of the failing run (should normally be empty)
+          required: false

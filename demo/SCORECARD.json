@@ -1,0 +1,451 @@
+{
+  "docs": {
+    "01_colour_semantics": {
+      "docx2obsidian": {
+        "colour_markers_pct": 100.0
+      },
+      "mammoth": {
+        "colour_markers_pct": 0.0
+      },
+      "markitdown": {
+        "colour_markers_pct": 0.0
+      },
+      "pandoc-raw": {
+        "colour_markers_pct": 0.0
+      }
+    },
+    "02_math_notes": {
+      "docx2obsidian": {
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "math_semantics_pct": 100.0,
+        "ordinals_clean_pct": 100.0
+      },
+      "mammoth": {
+        "katex_parseable_pct": null,
+        "math_jam_free": true,
+        "math_preserved_pct": 0.0,
+        "math_semantics_pct": 0.0,
+        "ordinals_clean_pct": 100.0
+      },
+      "markitdown": {
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "math_semantics_pct": 71.4,
+        "ordinals_clean_pct": 100.0
+      },
+      "pandoc-raw": {
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": false,
+        "math_preserved_pct": 100.0,
+        "math_semantics_pct": 85.7,
+        "ordinals_clean_pct": 0.0
+      }
+    },
+    "03_code_pseudo": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "pseudo_callouts_pct": 100.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      }
+    },
+    "04_structure": {
+      "docx2obsidian": {
+        "comments_pct": 100.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 100.0,
+        "toc_clean": true,
+        "tracked_ok": true,
+        "wikilinks_pct": 100.0
+      },
+      "mammoth": {
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      },
+      "markitdown": {
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      },
+      "pandoc-raw": {
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      }
+    },
+    "05_mixed_note": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "colour_markers_pct": 100.0,
+        "comments_pct": 100.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 100.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 100.0,
+        "wikilinks_pct": 100.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": null,
+        "math_jam_free": true,
+        "math_preserved_pct": 0.0,
+        "ordinals_clean_pct": 100.0,
+        "wikilinks_pct": 0.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 100.0,
+        "wikilinks_pct": 0.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 0.0,
+        "wikilinks_pct": 0.0
+      }
+    },
+    "06_tables_reference": {
+      "docx2obsidian": {
+        "gfm_tables_pct": 100.0
+      },
+      "mammoth": {
+        "gfm_tables_pct": 0.0
+      },
+      "markitdown": {
+        "gfm_tables_pct": 77.8
+      },
+      "pandoc-raw": {
+        "gfm_tables_pct": 0.0
+      }
+    },
+    "07_math_repair": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "colour_markers_pct": 100.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 100.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "math_semantics_pct": 100.0,
+        "ordinals_clean_pct": 100.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": null,
+        "math_jam_free": true,
+        "math_preserved_pct": 0.0,
+        "math_semantics_pct": 0.0,
+        "ordinals_clean_pct": 40.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 92.9,
+        "math_semantics_pct": 55.6,
+        "ordinals_clean_pct": 40.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 92.9,
+        "math_semantics_pct": 66.7,
+        "ordinals_clean_pct": 60.0
+      }
+    },
+    "08_links_map": {
+      "docx2obsidian": {
+        "wikilinks_pct": 75.0
+      },
+      "mammoth": {
+        "wikilinks_pct": 0.0
+      },
+      "markitdown": {
+        "wikilinks_pct": 0.0
+      },
+      "pandoc-raw": {
+        "wikilinks_pct": 0.0
+      }
+    },
+    "09_clean_office": {
+      "docx2obsidian": {
+        "gfm_tables_pct": 100.0
+      },
+      "mammoth": {
+        "gfm_tables_pct": 0.0
+      },
+      "markitdown": {
+        "gfm_tables_pct": 100.0
+      },
+      "pandoc-raw": {
+        "gfm_tables_pct": 0.0
+      }
+    },
+    "10_colour_notes": {
+      "docx2obsidian": {
+        "colour_markers_pct": 100.0
+      },
+      "mammoth": {
+        "colour_markers_pct": 0.0
+      },
+      "markitdown": {
+        "colour_markers_pct": 0.0
+      },
+      "pandoc-raw": {
+        "colour_markers_pct": 0.0
+      }
+    },
+    "11_code_blocks": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "pseudo_callouts_pct": 100.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "pseudo_callouts_pct": 0.0
+      }
+    },
+    "12_mixed_project": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "colour_markers_pct": 100.0,
+        "comments_pct": 100.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 100.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "math_semantics_pct": 100.0,
+        "ordinals_clean_pct": 100.0,
+        "wikilinks_pct": 100.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": null,
+        "math_jam_free": true,
+        "math_preserved_pct": 0.0,
+        "math_semantics_pct": 0.0,
+        "ordinals_clean_pct": 50.0,
+        "wikilinks_pct": 0.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 85.7,
+        "math_semantics_pct": 66.7,
+        "ordinals_clean_pct": 50.0,
+        "wikilinks_pct": 0.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 85.7,
+        "math_semantics_pct": 66.7,
+        "ordinals_clean_pct": 50.0,
+        "wikilinks_pct": 0.0
+      }
+    },
+    "13_notes_batch": {
+      "docx2obsidian": {
+        "code_fences_pct": 100.0,
+        "colour_markers_pct": 100.0,
+        "comments_pct": 100.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 100.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 100.0,
+        "pseudo_callouts_pct": 100.0,
+        "toc_clean": true,
+        "tracked_ok": true,
+        "wikilinks_pct": 50.0
+      },
+      "mammoth": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": null,
+        "math_jam_free": true,
+        "math_preserved_pct": 0.0,
+        "ordinals_clean_pct": 100.0,
+        "pseudo_callouts_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      },
+      "markitdown": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 100.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": true,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 100.0,
+        "pseudo_callouts_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      },
+      "pandoc-raw": {
+        "code_fences_pct": 0.0,
+        "colour_markers_pct": 0.0,
+        "comments_pct": 0.0,
+        "gfm_tables_pct": 0.0,
+        "hardbreaks_pct": 0.0,
+        "katex_parseable_pct": 100.0,
+        "math_jam_free": false,
+        "math_preserved_pct": 100.0,
+        "ordinals_clean_pct": 0.0,
+        "pseudo_callouts_pct": 0.0,
+        "toc_clean": false,
+        "tracked_ok": true,
+        "wikilinks_pct": 0.0
+      }
+    }
+  },
+  "environment": {
+    "competitors": {
+      "beautifulsoup4": "4.13.4",
+      "lxml": "5.4.0",
+      "mammoth": "1.13.0",
+      "markdownify": "1.2.4",
+      "markitdown": "0.1.9"
+    },
+    "katex": "0.16.25 (vendored, throwOnError)",
+    "pandoc": "pandoc 3.14",
+    "python": "3.14.8"
+  },
+  "headline": {
+    "docx2obsidian": {
+      "code_fences_pct": 100.0,
+      "colour_markers_pct": 100.0,
+      "comments_pct": 100.0,
+      "gfm_tables_pct": 100.0,
+      "hardbreaks_pct": 100.0,
+      "katex_parseable_pct": 100.0,
+      "math_preserved_pct": 100.0,
+      "math_semantics_pct": 100.0,
+      "ordinals_clean_pct": 100.0,
+      "pseudo_callouts_pct": 100.0,
+      "wikilinks_pct": 85.0
+    },
+    "mammoth": {
+      "code_fences_pct": 0.0,
+      "colour_markers_pct": 0.0,
+      "comments_pct": 0.0,
+      "gfm_tables_pct": 0.0,
+      "hardbreaks_pct": 0.0,
+      "math_preserved_pct": 0.0,
+      "math_semantics_pct": 0.0,
+      "ordinals_clean_pct": 78.0,
+      "pseudo_callouts_pct": 0.0,
+      "wikilinks_pct": 0.0
+    },
+    "markitdown": {
+      "code_fences_pct": 0.0,
+      "colour_markers_pct": 0.0,
+      "comments_pct": 0.0,
+      "gfm_tables_pct": 82.5,
+      "hardbreaks_pct": 0.0,
+      "katex_parseable_pct": 100.0,
+      "math_preserved_pct": 95.7,
+      "math_semantics_pct": 64.6,
+      "ordinals_clean_pct": 78.0,
+      "pseudo_callouts_pct": 0.0,
+      "wikilinks_pct": 0.0
+    },
+    "pandoc-raw": {
+      "code_fences_pct": 0.0,
+      "colour_markers_pct": 0.0,
+      "comments_pct": 0.0,
+      "gfm_tables_pct": 0.0,
+      "hardbreaks_pct": 0.0,
+      "katex_parseable_pct": 100.0,
+      "math_preserved_pct": 95.7,
+      "math_semantics_pct": 73.0,
+      "ordinals_clean_pct": 22.0,
+      "pseudo_callouts_pct": 0.0,
+      "wikilinks_pct": 0.0
+    }
+  }
+}

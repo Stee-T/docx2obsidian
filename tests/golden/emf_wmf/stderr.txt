@@ -1,0 +1,1 @@
+WARN: soffice could not convert image_wmf.wmf — kept metafile [emf_wmf]
